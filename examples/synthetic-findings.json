@@ -1,0 +1,252 @@
+{
+  "source": "aws.securityhub",
+  "detail-type": "Security Hub Findings - Imported",
+  "detail": {
+    "findings": [
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-001",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-001",
+            "Type": "AwsS3Bucket",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "HIGH"
+        },
+        "Title": "Public access policy on audit bucket",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        },
+        "Compliance": {
+          "SecurityControlId": "S3.1",
+          "Status": "FAILED"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-002",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-002",
+            "Type": "AwsEc2SecurityGroup",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "HIGH"
+        },
+        "Title": "Production security group permits broad ingress",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        },
+        "Compliance": {
+          "SecurityControlId": "EC2.18",
+          "Status": "FAILED"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-003",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-003",
+            "Type": "AwsCloudTrailTrail",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "MEDIUM"
+        },
+        "Title": "CloudTrail integrity validation requires review",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        },
+        "Compliance": {
+          "SecurityControlId": "CloudTrail.4",
+          "Status": "FAILED"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-004",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-004",
+            "Type": "AwsIamPolicy",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "CRITICAL"
+        },
+        "Title": "IAM policy grants administrative permissions",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        },
+        "Compliance": {
+          "SecurityControlId": "IAM.1",
+          "Status": "FAILED"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-005",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-005",
+            "Type": "AwsEcrContainerImage",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "HIGH"
+        },
+        "Title": "Repository image has a vulnerable dependency",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-006",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-006",
+            "Type": "AwsDynamoDbTable",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "MEDIUM"
+        },
+        "Title": "Data store encryption configuration needs review",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        },
+        "Compliance": {
+          "SecurityControlId": "DynamoDB.1",
+          "Status": "FAILED"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-007",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-007",
+            "Type": "AwsAccount",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "INFORMATIONAL"
+        },
+        "Title": "Account password policy meets baseline",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        },
+        "Compliance": {
+          "SecurityControlId": "IAM.7",
+          "Status": "PASSED"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-008",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-008",
+            "Type": "AwsS3Bucket",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "LOW"
+        },
+        "Title": "S3 access logging requires owner review",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        },
+        "Compliance": {
+          "SecurityControlId": "S3.9",
+          "Status": "FAILED"
+        }
+      },
+      {
+        "SchemaVersion": "2018-10-08",
+        "Id": "synthetic-finding-009",
+        "ProductArn": "arn:aws:securityhub:us-east-1::product/aws/securityhub",
+        "AwsAccountId": "000000000000",
+        "Region": "us-east-1",
+        "Resources": [
+          {
+            "Id": "arn:aws:example:us-east-1:000000000000:synthetic/resource-009",
+            "Type": "AwsEc2Instance",
+            "Region": "us-east-1"
+          }
+        ],
+        "Severity": {
+          "Label": "HIGH"
+        },
+        "Title": "Synthetic threat finding for an EC2 instance",
+        "UpdatedAt": "2026-12-08T12:00:00Z",
+        "CreatedAt": "2026-12-08T12:00:00Z",
+        "RecordState": "ACTIVE",
+        "Workflow": {
+          "Status": "NEW"
+        }
+      }
+    ]
+  }
+}

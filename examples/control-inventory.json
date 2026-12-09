@@ -1,0 +1,66 @@
+[
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "S3.1",
+    "status": "FAILED",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  },
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "IAM.1",
+    "status": "FAILED",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  },
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "IAM.7",
+    "status": "PASSED",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  },
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "CloudTrail.4",
+    "status": "UNKNOWN",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  },
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "EC2.18",
+    "status": "FAILED",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  },
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "S3.9",
+    "status": "UNKNOWN",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  },
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "DynamoDB.1",
+    "status": "FAILED",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  },
+  {
+    "account_id": "000000000000",
+    "region": "us-east-1",
+    "control_id": "Config.1",
+    "status": "PASSED",
+    "evaluated_at": "2026-12-08T12:00:00Z",
+    "suppressed": false
+  }
+]

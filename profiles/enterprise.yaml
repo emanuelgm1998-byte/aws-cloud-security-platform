@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "name": "cloud-security",
+  "profile": "enterprise",
+  "mode": "development",
+  "environment": "development",
+  "accounts": [
+    "000000000000"
+  ],
+  "regions": [
+    "us-east-1"
+  ],
+  "organization_mode": false,
+  "delegated_administrator_account": null,
+  "config_recorder_mode": "customer-managed",
+  "cost_acknowledged": false,
+  "automatic_remediation": false,
+  "services": {
+    "securityhub": {
+      "ownership": "managed",
+      "enabled": true,
+      "reference": null
+    },
+    "guardduty": {
+      "ownership": "managed",
+      "enabled": true,
+      "reference": null
+    },
+    "inspector": {
+      "ownership": "managed",
+      "enabled": true,
+      "reference": null
+    },
+    "access_analyzer": {
+      "ownership": "managed",
+      "enabled": true,
+      "reference": null
+    },
+    "macie": {
+      "ownership": "optional",
+      "enabled": false,
+      "reference": null
+    },
+    "config": {
+      "ownership": "managed",
+      "enabled": true,
+      "reference": null
+    },
+    "cloudtrail": {
+      "ownership": "managed",
+      "enabled": true,
+      "reference": null
+    }
+  },
+  "standards_arns": {},
+  "inspector_types": [
+    "ECR"
+  ],
+  "guardduty_features": []
+}
