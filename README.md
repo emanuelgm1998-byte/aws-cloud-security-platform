@@ -10,25 +10,17 @@ An inspectable AWS security platform with modular Terraform, a Python findings e
 
 This engineering release includes working source code and a synthetic local sandbox. Terraform has been validated with mocked providers; deployment and live AWS integration remain unverified. The CLI deliberately blocks cloud assessment, plan and deployment. [Delivery status](IMPLEMENTATION-STATUS.md)
 
-## Business use
+## Business value
+
+Built for cloud engineering teams, security consultants and platform owners who need an inspectable foundation for AWS security operations. Teams can evaluate findings workflows locally, review infrastructure ownership and adapt the source to their operating model.
 
 Security teams need a consistent view of findings, ownership and supporting evidence across accounts and regions. This platform brings AWS-native detection into a scoped findings model and separates risk prioritization from control coverage. The buyer retains ownership of accounts, data, service activation and costs.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  D[Security Hub CSPM / detection services] --> E[EventBridge]
-  E --> Q[SQS + separate dead-letter queues]
-  Q --> P[Python processor Lambda]
-  P --> T[(DynamoDB findings)]
-  U[Analyst browser] --> F[CloudFront + private S3 frontend]
-  U --> C[Cognito / PKCE]
-  U --> A[API Gateway JWT]
-  A --> R[Read Lambda]
-  R --> T
-  L[CloudTrail + Config] --> S[(Encrypted audit archive)]
-```
+![Cloud security architecture with a white canvas and clearly separated service responsibilities](architecture/diagrams/high-level.png)
+
+[Editable architecture diagram](architecture/diagrams/high-level.svg)
 
 Six independently configured stacks separate bootstrap, foundation, governance, detection, automation and reporting. Apply dependency order is **00 → 01 → 02 → 03 → 05 → 04**: automation consumes the reporting stack's table and notification outputs. The browser calls the authenticated API directly. [Architecture and boundaries](docs/ARCHITECTURE.md)
 
@@ -41,9 +33,11 @@ Six independently configured stacks separate bootstrap, foundation, governance, 
 - **Infrastructure.** Security Hub CSPM, GuardDuty, Inspector, Access Analyzer, optional Macie, Config, CloudTrail, encrypted storage, queues and monitoring are represented in Terraform.
 - **Evidence.** JSON, CSV and HTML exports, configuration validation, deterministic source packaging and a per-file SHA-256 manifest.
 
-## Security console
+## Platform dashboard — local preview
 
-![Local security console with synthetic findings](assets/dashboard.png)
+![Independent platform dashboard running locally with synthetic example findings — not the AWS Management Console](assets/dashboard.png)
+
+**This is the project’s own React dashboard, not the AWS Management Console or an official AWS product interface.** The screenshot shows a local preview with synthetic example findings. This independent project is not affiliated with or endorsed by AWS.
 
 The local dashboard supports findings, posture, proposal creation and reports. The cloud console implements authenticated findings reads and current-page export. Cloud posture inventory, cloud remediation and automatic report archival remain integration work. Synthetic fixtures are visibly labeled and excluded from the Lambda package.
 
@@ -100,9 +94,20 @@ Read and processor Lambdas have separate roles. The API requires Cognito access 
 
 Local validation covers Python behavior, frontend compilation and Terraform mock plans. These checks do not establish deployment readiness, regulatory certification or parity with a commercial CNAPP. [Security](SECURITY.md) · [Validation](VALIDATION.md) · [Costs](COST-ESTIMATION.md)
 
-## Commercial distribution
+## Delivery and commercial enquiries
 
-The source package is reproducible for an unchanged source tree and includes a file manifest. This publication is an engineering candidate for inspection and further integration. Commercial licensing, support terms and production acceptance require the owner's agreement. [License status](LICENSE)
+The delivery includes the Python engine, React dashboard, six Terraform stack roots, configuration profiles, synthetic fixtures, tests and technical documentation. A downloadable source archive includes a per-file SHA-256 manifest and an archive checksum.
+
+| Included in this edition | Requires separate production acceptance |
+| --- | --- |
+| Local findings, scoring, reports and remediation simulation | Live AWS integration and recovery tests |
+| Terraform modules and mocked validation | Account onboarding, IAM review and authorized deployment |
+| Dashboard source and synthetic preview | Cloud posture inventory and real remediation workflows |
+| Installation and architecture documentation | Agreed licensing, implementation scope and support terms |
+
+[Download the engineering candidate](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/releases/tag/v1.0.0-engineering) · [Review the delivery status](IMPLEMENTATION-STATUS.md) · [License terms](LICENSE)
+
+For commercial licensing or an implementation discussion, [contact Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/). Specify your account and region scope, existing security services and intended integration. Pricing, support and service commitments are subject to a separate agreement.
 
 ## Author and credentials
 
