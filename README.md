@@ -6,15 +6,23 @@
 
 Engineering edition 1.0.0 · Architecture V3 · Series 05/07 · [Español](README.es.md)
 
-An inspectable AWS security platform with modular Terraform, a Python findings engine and a React security console. Normalize findings, inspect risk context, measure control coverage and review remediation proposals in a reproducible local workspace.
+An inspectable AWS security platform with modular Terraform, a Python findings engine and an independent React dashboard. Normalize findings, inspect risk context, measure control coverage and review remediation proposals in a reproducible local workspace.
 
 This engineering release includes working source code and a synthetic local sandbox. Terraform has been validated with mocked providers; deployment and live AWS integration remain unverified. The CLI deliberately blocks cloud assessment, plan and deployment. [Delivery status](IMPLEMENTATION-STATUS.md)
 
+[Architecture](#architecture) · [Local preview](#platform-dashboard--local-preview) · [Quick start](#quick-start) · [Commercial enquiries](#delivery-and-commercial-enquiries)
+
 ## Business value
 
-Built for cloud engineering teams, security consultants and platform owners who need an inspectable foundation for AWS security operations. Teams can evaluate findings workflows locally, review infrastructure ownership and adapt the source to their operating model.
+For cloud security teams, platform owners and consultants evaluating an inspectable security operations foundation. The local workflow connects findings, business context, control coverage and proposed response without requiring an AWS account.
 
-Security teams need a consistent view of findings, ownership and supporting evidence across accounts and regions. This platform brings AWS-native detection into a scoped findings model and separates risk prioritization from control coverage. The buyer retains ownership of accounts, data, service activation and costs.
+| Team need | Delivered mechanism | Practical value |
+| --- | --- | --- |
+| Compare findings across sources | Normalized records, account/region scope and bounded queries | Review a consistent findings model and ownership context. |
+| Prioritize with incomplete evidence | Weighted scoring, visible uncertainty and separate coverage metrics | Distinguish risk priority from the completeness of assessment. |
+| Review response before execution | Local proposals, evidence exports and remediation simulation | Evaluate the response workflow before integrating real actions. |
+
+The buyer retains control of accounts, data, security service activation and costs. This engineering edition supports local evaluation and implementation planning; live security operations require additional integration and acceptance.
 
 ## Architecture
 
@@ -39,7 +47,7 @@ Six independently configured stacks separate bootstrap, foundation, governance, 
 
 **This is the project’s own React dashboard, not the AWS Management Console or an official AWS product interface.** The screenshot shows a local preview with synthetic example findings. This independent project is not affiliated with or endorsed by AWS.
 
-The local dashboard supports findings, posture, proposal creation and reports. The cloud console implements authenticated findings reads and current-page export. Cloud posture inventory, cloud remediation and automatic report archival remain integration work. Synthetic fixtures are visibly labeled and excluded from the Lambda package.
+The local dashboard supports findings, posture, proposal creation and reports. The cloud dashboard source implements authenticated findings reads and current-page export. Cloud posture inventory, cloud remediation and automatic report archival remain integration work. Synthetic fixtures are visibly labeled and excluded from the Lambda package.
 
 ## Profiles and integration
 
@@ -92,22 +100,26 @@ Open `http://127.0.0.1:8787`. Stop with Ctrl+C. The persistent synthetic databas
 
 Read and processor Lambdas have separate roles. The API requires Cognito access tokens and an allowed security group. All authorized security groups currently share the configured fleet scope; this is an operator console, not a tenant-isolated SaaS service. Local identity is a development convenience and does not establish real separation of duties.
 
-Local validation covers Python behavior, frontend compilation and Terraform mock plans. These checks do not establish deployment readiness, regulatory certification or parity with a commercial CNAPP. [Security](SECURITY.md) · [Validation](VALIDATION.md) · [Costs](COST-ESTIMATION.md)
+The recorded local run passed **38 Python tests**, Ruff, TypeScript/Vite compilation, a local browser workflow and mock plans across **six Terraform roots**. Checkov did not complete because its launcher failed; Trivy, Gitleaks, TFLint and OPA were not validated. Live AWS and Cognito integration remain untested. These checks do not establish deployment readiness, regulatory certification or parity with a commercial CNAPP. [Security](SECURITY.md) · [Validation](VALIDATION.md) · [Costs](COST-ESTIMATION.md)
 
 ## Delivery and commercial enquiries
 
-The delivery includes the Python engine, React dashboard, six Terraform stack roots, configuration profiles, synthetic fixtures, tests and technical documentation. A downloadable source archive includes a per-file SHA-256 manifest and an archive checksum.
+The engineering edition includes the Python findings engine, React dashboard, six Terraform roots, profiles, synthetic fixtures, tests and technical documentation.
 
-| Included in this edition | Requires separate production acceptance |
+| Included in this edition | Separate production acceptance |
 | --- | --- |
-| Local findings, scoring, reports and remediation simulation | Live AWS integration and recovery tests |
-| Terraform modules and mocked validation | Account onboarding, IAM review and authorized deployment |
-| Dashboard source and synthetic preview | Cloud posture inventory and real remediation workflows |
-| Installation and architecture documentation | Agreed licensing, implementation scope and support terms |
+| Local findings, scoring, posture and report workflows | Live source integration, coverage inventory and recovery tests |
+| Hash-bound proposals and local remediation simulation | Authenticated approval, real remediation and audit integration |
+| Terraform modules, provider locks and mock validation | Customer IAM, account onboarding and authorized deployment |
+| Dashboard source, operating guides and checksum-based source archive | Scanner completion, licensing and support agreement |
 
-[Download the engineering candidate](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/releases/tag/v1.0.0-engineering) · [Review the delivery status](IMPLEMENTATION-STATUS.md) · [License terms](LICENSE)
+**Evaluation path:** run the synthetic local workflow → review findings and coverage semantics → map account ownership and existing services → agree integration and acceptance milestones.
 
-For commercial licensing or an implementation discussion, [contact Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/). Specify your account and region scope, existing security services and intended integration. Pricing, support and service commitments are subject to a separate agreement.
+[Download the engineering candidate](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/releases/tag/v1.0.0-engineering) · [Delivery status](IMPLEMENTATION-STATUS.md) · [License terms](LICENSE)
+
+The archive includes a per-file SHA-256 manifest and outer checksum. Release assets are versioned snapshots. Public source availability grants no general use or redistribution license; commercial rights require a separate agreement.
+
+To scope an engagement, [contact Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/) with your intended use, existing environment and acceptance requirements. Licensing, implementation, pricing and support are agreed separately; no managed service or SLA is included by this repository.
 
 ## Author and credentials
 
