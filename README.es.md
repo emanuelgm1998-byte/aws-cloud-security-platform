@@ -12,6 +12,18 @@ Plataforma de seguridad AWS con Terraform modular, motor Python de hallazgos y d
 
 [Arquitectura](#arquitectura) · [Vista local](#dashboard-propio--vista-previa-local) · [Inicio rápido](#inicio-rápido) · [Consultas comerciales](#entrega-y-consultas-comerciales)
 
+## Encaje comercial
+
+**Convertir hallazgos de seguridad en prioridades de revisión explicables.**
+
+**Cliente objetivo:** Equipos de seguridad cloud que evalúan hallazgos y respuesta controlada.
+
+**Entregable actual:** Inteligencia local de hallazgos, cobertura, simulación de remediación y Terraform.
+
+**Estado de compra técnica:** Edición local de ingeniería; fuentes reales, scanners y aceptación AWS pendientes.
+
+[Alcance, evaluación y criterios de aceptación](COMMERCIAL-BRIEF.es.md) · [Conversar sobre tu proyecto](https://www.linkedin.com/in/emanuel-gonzalez-michea/)
+
 ## Valor para el negocio
 
 Para equipos de seguridad cloud, responsables de plataforma y consultores que evalúan una base de operaciones cuyo código y reglas pueden inspeccionar.

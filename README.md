@@ -12,6 +12,18 @@ This engineering release includes working source code and a synthetic local sand
 
 [Architecture](#architecture) · [Local preview](#platform-dashboard--local-preview) · [Quick start](#quick-start) · [Commercial enquiries](#delivery-and-commercial-enquiries)
 
+## Commercial fit
+
+**Turn security findings into explainable review priorities.**
+
+**Best fit:** Cloud security teams evaluating findings and controlled response workflows.
+
+**Current deliverable:** Local findings intelligence, coverage views, remediation simulation and Terraform.
+
+**Evaluation status:** Local engineering edition; live sources, scanners and AWS acceptance remain.
+
+[Scope, evaluation and acceptance criteria](COMMERCIAL-BRIEF.md) · [Discuss your project](https://www.linkedin.com/in/emanuel-gonzalez-michea/)
+
 ## Business value
 
 For cloud security teams, platform owners and consultants evaluating an inspectable security operations foundation. The local workflow connects findings, business context, control coverage and proposed response without requiring an AWS account.
