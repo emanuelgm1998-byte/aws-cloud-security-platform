@@ -1,46 +1,40 @@
-# Cloud Security & CSPM — ficha comercial
+# Cloud Security & CSPM — ficha de evaluación
 
-[English](COMMERCIAL-BRIEF.md) · [Documentación técnica](README.es.md)
+[English](COMMERCIAL-BRIEF.md) · [Alcance técnico](README.es.md) · [Validación registrada](VALIDATION.md)
 
-## Decisión que facilita
+## La decisión que facilita
 
-Convertir hallazgos de seguridad en prioridades de revisión explicables.
+¿Puede tu equipo explicar por qué un hallazgo necesita atención, distinguir cobertura de evaluación y riesgo, y revisar una respuesta antes de ejecutarla? Esta edición local de ingeniería ofrece un flujo inspeccionable para responder esas preguntas.
 
-Cliente objetivo: Equipos de seguridad cloud que evalúan hallazgos y respuesta controlada. El propósito de la evaluación es comprobar encaje técnico antes de acordar implementación, licencia o soporte.
+El repositorio incluye motor Python de hallazgos, dashboard React propio, simulación de remediación y seis stacks Terraform. La integración real con AWS y la finalización de scanners siguen pendientes de aceptación. El dashboard es una aplicación independiente, no la AWS Management Console.
 
-## Alcance disponible
+## Primer piloto acotado
 
-Inteligencia local de hallazgos, cobertura, simulación de remediación y Terraform.
+Comenzar con los hallazgos sintéticos incluidos. Seleccionar uno, revisar sus campos normalizados y contexto de riesgo, comparar postura y cobertura, preparar una respuesta y exportar la evidencia. Las identidades locales y la remediación son simuladas.
 
-**Madurez:** Edición local de ingeniería; fuentes reales, scanners y aceptación AWS pendientes. El README y los informes de validación identifican las pruebas ejecutadas y sus límites. La disponibilidad pública del código no modifica su licencia.
+| Elemento de revisión | Entregable a inspeccionar | Pregunta de aceptación |
+| --- | --- | --- |
+| Hallazgo y responsable | Registro normalizado con cuenta, región y recurso | ¿Conserva la información necesaria para el responsable de respuesta? |
+| Prioridad y cobertura | Explicación del puntaje, incertidumbre visible y denominador de cobertura | ¿Puede explicarse la prioridad sin interpretar evidencia ausente como un control aprobado? |
+| Respuesta propuesta | Propuesta vinculada y evidencia de aprobación/ejecución simulada | ¿Son claros el objetivo, la acción y los controles de aprobación y cambios de estado? |
+| Transferencia de evidencia | Exportación JSON, CSV o HTML | ¿Puede otro revisor reproducir la decisión a partir de las entradas registradas? |
 
-## Ejemplo de evaluación
+El piloto evalúa el flujo local. La incorporación de fuentes, las aprobaciones autenticadas y la remediación real corresponden a una fase de integración con alcance propio.
 
-El comprador aporta: propietarios de cuentas, servicios de seguridad, inventario de controles y responsables de respuesta. Se selecciona un escenario acotado y se ejecuta la validación local documentada. Los resultados se convierten en una lista de decisiones, dependencias y trabajo pendiente para ese entorno.
+## Información para proponer una integración
 
-## Modalidades para acordar
+Describir cuentas y regiones, responsables de servicios de seguridad existentes, formatos de origen, inventario de controles y responsables de respuesta. Acordar tratamiento de datos, retención y acceso antes de aportar hallazgos operativos.
 
-| Modalidad | Resultado que debe especificarse en la propuesta |
-| --- | --- |
-| Revisión de arquitectura | Alcance, restricciones, decisiones técnicas y backlog priorizado |
-| Piloto acotado | Un escenario, datos autorizados y evidencia de aceptación |
-| Implementación e integración | Adaptación al entorno, pruebas y plan de recuperación |
-| Transferencia operativa | Runbooks, responsables, formación y condiciones de soporte |
+La propuesta debe identificar la fuente seleccionada, límite de cuenta, permisos de lectura, casos esperados y procedimiento de recuperación. La aceptación debe cubrir pruebas autorizadas con fuentes reales, identidad, resultados de scanners y transferencia operativa; las pruebas locales simuladas no demuestran esos resultados.
 
-Estas modalidades sirven para definir una propuesta; no constituyen paquetes contratados, precios publicados ni promesas de disponibilidad.
+## Alcance comercial
 
-## Criterios de aceptación propuestos
+Revisión de arquitectura, piloto, implementación y transferencia pueden acordarse por separado. El contrato debe definir entregables, exclusiones, revisores, tratamiento de defectos, licencia y soporte. Publicar este código no incluye servicio de monitoreo productivo, certificación normativa ni SLA.
 
-Hallazgos normalizados; denominadores de cobertura acordados; revisión y lectura real validadas.
+El comprador conserva cuentas, credenciales, activación de servicios AWS y sus costos. La [licencia del repositorio](LICENSE) rige el material publicado; los derechos comerciales requieren acuerdo.
 
-Cada contrato debe concretar alcance, entorno, responsables, evidencia requerida y tratamiento de defectos. Los resultados locales no sustituyen las pruebas en la infraestructura del comprador.
+## Comenzar por un flujo de seguridad
 
-## Responsabilidades y costos
+[Conversar con Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/) indicando fuente de hallazgos, decisión que necesitas mejorar y responsable de respuesta. Mantener credenciales y hallazgos operativos fuera de canales públicos.
 
-El comprador controla sus cuentas, datos, credenciales y autorizaciones. La propuesta debe identificar los recursos creados, los existentes, el propietario del estado y los costos de servicios externos. No se garantizan ahorros, cumplimiento normativo, disponibilidad ni SLA con este repositorio.
-
-Licencia, servicios profesionales, hosting y soporte se acuerdan por separado. Revisar las condiciones del repositorio antes del uso o la redistribución comercial.
-
-## Próximo paso
-
-[Contactar a Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/) con el problema de negocio, entorno actual, escenario prioritario y criterios de éxito. No enviar secretos ni información de clientes por canales públicos.
+[Comparar soluciones del portafolio](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte/blob/main/SOLUTIONS.es.md)

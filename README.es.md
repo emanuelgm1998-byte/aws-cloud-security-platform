@@ -12,18 +12,6 @@ Plataforma de seguridad AWS con Terraform modular, motor Python de hallazgos y d
 
 [Arquitectura](#arquitectura) · [Vista local](#dashboard-propio--vista-previa-local) · [Inicio rápido](#inicio-rápido) · [Consultas comerciales](#entrega-y-consultas-comerciales)
 
-## Encaje comercial
-
-**Convertir hallazgos de seguridad en prioridades de revisión explicables.**
-
-**Cliente objetivo:** Equipos de seguridad cloud que evalúan hallazgos y respuesta controlada.
-
-**Entregable actual:** Inteligencia local de hallazgos, cobertura, simulación de remediación y Terraform.
-
-**Estado de compra técnica:** Edición local de ingeniería; fuentes reales, scanners y aceptación AWS pendientes.
-
-[Alcance, evaluación y criterios de aceptación](COMMERCIAL-BRIEF.es.md) · [Conversar sobre tu proyecto](https://www.linkedin.com/in/emanuel-gonzalez-michea/)
-
 ## Valor para el negocio
 
 Para equipos de seguridad cloud, responsables de plataforma y consultores que evalúan una base de operaciones cuyo código y reglas pueden inspeccionar.
@@ -35,6 +23,8 @@ Para equipos de seguridad cloud, responsables de plataforma y consultores que ev
 | Revisar una respuesta antes de ejecutarla | Propuestas locales, exportaciones y simulación | Evaluar el proceso antes de integrar acciones reales. |
 
 El comprador conserva cuentas, datos, activación de servicios y costos. La edición permite evaluación local y planificación; la operación real necesita integración y aceptación adicionales.
+
+**Primer escenario de evaluación:** seguir un hallazgo sintético desde su normalización hasta una propuesta de respuesta y su exportación. Acordar qué evidencia permite priorizarlo y quién debe revisar la acción. [Alcance y entregables del piloto](COMMERCIAL-BRIEF.es.md)
 
 ## Arquitectura
 
@@ -134,6 +124,8 @@ La edición reúne motor, dashboard, infraestructura, perfiles, fixtures, prueba
 El archivo incluye manifiesto SHA-256 y checksum externo. Cada release conserva su versión fija. El acceso público al código no concede licencia general de uso o redistribución; los derechos comerciales se acuerdan por separado.
 
 Para definir un proyecto, [contacta a Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/) e indica el uso previsto, tu entorno actual y los criterios de aceptación. Licencia, implementación, precio y soporte se acuerdan por separado. El repositorio no incluye un servicio gestionado ni un SLA.
+
+[Comparar con las otras soluciones del portafolio](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte/blob/main/SOLUTIONS.es.md)
 
 ## Autor y credenciales
 

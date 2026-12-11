@@ -12,18 +12,6 @@ This engineering release includes working source code and a synthetic local sand
 
 [Architecture](#architecture) · [Local preview](#platform-dashboard--local-preview) · [Quick start](#quick-start) · [Commercial enquiries](#delivery-and-commercial-enquiries)
 
-## Commercial fit
-
-**Turn security findings into explainable review priorities.**
-
-**Best fit:** Cloud security teams evaluating findings and controlled response workflows.
-
-**Current deliverable:** Local findings intelligence, coverage views, remediation simulation and Terraform.
-
-**Evaluation status:** Local engineering edition; live sources, scanners and AWS acceptance remain.
-
-[Scope, evaluation and acceptance criteria](COMMERCIAL-BRIEF.md) · [Discuss your project](https://www.linkedin.com/in/emanuel-gonzalez-michea/)
-
 ## Business value
 
 For cloud security teams, platform owners and consultants evaluating an inspectable security operations foundation. The local workflow connects findings, business context, control coverage and proposed response without requiring an AWS account.
@@ -35,6 +23,8 @@ For cloud security teams, platform owners and consultants evaluating an inspecta
 | Review response before execution | Local proposals, evidence exports and remediation simulation | Evaluate the response workflow before integrating real actions. |
 
 The buyer retains control of accounts, data, security service activation and costs. This engineering edition supports local evaluation and implementation planning; live security operations require additional integration and acceptance.
+
+**First evaluation scenario:** follow one synthetic finding from normalization through a response proposal and evidence export. Agree which evidence supports its priority and who reviews the action. [Pilot scope and deliverables](COMMERCIAL-BRIEF.md)
 
 ## Architecture
 
@@ -132,6 +122,8 @@ The engineering edition includes the Python findings engine, React dashboard, si
 The archive includes a per-file SHA-256 manifest and outer checksum. Release assets are versioned snapshots. Public source availability grants no general use or redistribution license; commercial rights require a separate agreement.
 
 To scope an engagement, [contact Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/) with your intended use, existing environment and acceptance requirements. Licensing, implementation, pricing and support are agreed separately; no managed service or SLA is included by this repository.
+
+[Compare the other portfolio solutions](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte/blob/main/SOLUTIONS.md)
 
 ## Author and credentials
 

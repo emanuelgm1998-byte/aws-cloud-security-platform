@@ -1,46 +1,40 @@
-# Cloud Security & CSPM — commercial brief
+# Cloud Security & CSPM — evaluation brief
 
-[Español](COMMERCIAL-BRIEF.es.md) · [Technical documentation](README.md)
+[Español](COMMERCIAL-BRIEF.es.md) · [Technical scope](README.md) · [Recorded validation](VALIDATION.md)
 
-## Business decision
+## The decision this supports
 
-Turn security findings into explainable review priorities.
+Can your team explain why a finding needs attention, distinguish assessment coverage from risk, and review a proposed response before execution? This local engineering edition gives security teams an inspectable workflow for answering those questions.
 
-Best fit: Cloud security teams evaluating findings and controlled response workflows. Evaluation establishes technical fit before an implementation, license or support agreement.
+The repository includes a Python findings engine, its own React dashboard, remediation simulation and six Terraform roots. Live AWS integration and scanner completion remain acceptance work. The dashboard is an independent application, not the AWS Management Console.
 
-## Available scope
+## A bounded first pilot
 
-Local findings intelligence, coverage views, remediation simulation and Terraform.
+Start with the supplied synthetic findings. Select one finding, inspect its normalized fields and risk context, compare posture with coverage, prepare a response proposal and export the evidence. Local actor identities and remediation are simulated.
 
-**Maturity:** Local engineering edition; live sources, scanners and AWS acceptance remain. The README and validation reports identify executed checks and their limitations. Public source availability does not change the repository license.
+| Review item | Deliverable to inspect | Acceptance question |
+| --- | --- | --- |
+| Finding and ownership | Normalized record with account, Region and resource context | Does the record retain the information the response owner needs? |
+| Priority and coverage | Score explanation, visible uncertainty and coverage denominator | Can the reviewer explain priority without treating missing evidence as a pass? |
+| Proposed response | Bound proposal and simulated approval/execution evidence | Are the target, action, approval and drift checks understandable? |
+| Evidence handover | JSON, CSV or HTML export | Can another reviewer reproduce the decision from the recorded inputs? |
 
-## Evaluation scenario
+The pilot is an evaluation of the local workflow. Source onboarding, authenticated approvals and real remediation belong in a separately scoped integration phase.
 
-The buyer supplies: account ownership, enabled security services, control inventory and response owners. Select one bounded scenario and run the documented local validation. Use the evidence to identify decisions, dependencies and remaining integration work for that environment.
+## What to provide for an integration proposal
 
-## Engagement options to scope
+Describe the account and Region scope, existing security-service owners, source formats, control inventory and response responsibilities. Agree data handling, retention and access boundaries before supplying operational findings.
 
-| Option | Outcome to define in a proposal |
-| --- | --- |
-| Architecture review | Constraints, technical decisions and a prioritized implementation backlog |
-| Bounded pilot | One scenario, authorized inputs and acceptance evidence |
-| Implementation and integration | Environment-specific adaptation, tests and a recovery plan |
-| Operational handover | Runbooks, ownership, training and support terms |
+A proposal should name the selected source, account boundary, read permissions, expected finding fixtures and recovery procedure. Acceptance must include authorized live-source tests, identity enforcement, scanner results and operational handover; local mock tests cannot establish these outcomes.
 
-These are proposal structures, not contracted packages, published prices or availability commitments.
+## Commercial scope
 
-## Proposed acceptance criteria
+Architecture review, a bounded pilot, implementation and handover can be scoped independently. The agreement should identify deliverables, exclusions, reviewers, defect handling, licensing and support terms. No production monitoring service, regulatory certification or SLA is included by publishing this source.
 
-Findings normalize correctly; coverage denominators are agreed; review controls and live read access are validated.
+The buyer owns accounts, credentials, activation of AWS services and their costs. [Repository license](LICENSE) governs the published material; commercial rights require agreement.
 
-An agreement must specify scope, environment, accountable owners, evidence and defect handling. Local results do not replace acceptance in the buyer's infrastructure.
+## Start with one security workflow
 
-## Ownership and commercial boundaries
+[Discuss the scope with Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/) and describe the finding source, decision you need to improve and intended response owner. Keep credentials and operational findings out of public channels.
 
-The buyer controls accounts, data, credentials and authorizations. Identify created and existing resources, state ownership and third-party service costs before integration. This repository guarantees no savings, regulatory certification, availability or SLA.
-
-Licensing, professional services, hosting and support are separate terms. Review the repository license before commercial use or redistribution.
-
-## Next step
-
-[Contact Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/) with the business problem, current environment, priority scenario and success criteria. Keep secrets and customer records out of public channels.
+[Compare portfolio solutions](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte/blob/main/SOLUTIONS.md)
